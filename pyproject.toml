@@ -1,7 +1,8 @@
 [project]
-name = "comfyui-minimax-h3-text-embeddings"
+name = "minimax-h3-text-embeddings"
 version = "0.1.0"
-description = "Add your description here"
+license = { file = "LICENSE" }
+description = "Support loading text embeddings for Minimax H3 in DiffSynth format"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -9,3 +10,10 @@ dependencies = [
     "safetensors>=0.8.0",
     "torch>=2.13.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/2929Dance/ComfyUI-Minimax-H3-Text-Embeddings"
+
+[tool.comfy]
+PublisherId = "tomedonaku29"
+DisplayName = "Minimax H3 Text Embeddings Node"
